@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Interest & Lifestyle | Nurul Ain</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="interest-page">
+
+    <!-- HEADER - SAME AS HOME -->
+
+    <header class="fashion-header">
+
+        <div class="brand-name">
+            <a href="index.html">N.A.</a>
+        </div>
+
+        <nav class="fashion-navigation">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="interest.html">LIFESTYLE</a>
+            <a href="experience.html">EXPERIENCE</a>
+            <a href="education.html">EDUCATION</a>
+            <a href="projects.html">PROJECTS</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+        <div class="header-year">EST. 2026</div>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+
+        <section class="interest-hero">
+
+            <p class="interest-eyebrow">
+                02 — THE THINGS I LOVE
+            </p>
+
+            <h1>
+                My Interest & <span>Lifestyle.</span>
+            </h1>
+
+            <p class="interest-subtitle">
+                A little collection of things that make me happy.
+            </p>
+
+        </section>
+
+
+        <!-- FASHION AND MAKEUP -->
+
+        <section class="interest-section">
+
+            <div class="interest-card">
+
+                <p class="interest-label">01 — PERSONAL STYLE</p>
+
+                <h2>Fashion, Makeup & Self-Confidence</h2>
+
+                <p>
+                    I enjoy dressing up, choosing beautiful outfits, doing my
+                    makeup and taking pictures of myself. For me, getting ready
+                    is more than just looking good. It is a way to express my
+                    personal style, feel good about myself and build my
+                    self-confidence. I believe that when I feel comfortable
+                    and confident with my appearance, I can express myself better.
+                </p>
+
+                <div class="interest-images">
+
+                    <img src="images/ain-ootd1.png"
+                         alt="My OOTD"
+                         class="interest-image">
+
+                    <img src="images/ain-ootd2.png"
+                         alt="My OOTD"
+                         class="interest-image">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOD -->
+
+        <section class="interest-section interest-food">
+
+            <div class="interest-card">
+
+                <p class="interest-label">02 — FOOD EXPLORATION</p>
+
+                <h2>Exploring Different Foods</h2>
+
+                <p>
+                    I love trying different types of food, such as Western
+                    dishes, desserts and Chinese cuisine. I enjoy exploring
+                    new flavours because every food has its own unique taste
+                    and experience. Trying different food also allows me to
+                    discover new favourite dishes and enjoy memorable moments
+                    with the people around me. For me, food is not just about
+                    eating, but also about exploring and enjoying new experiences.
+                </p>
+
+                <div class="interest-images">
+
+                    <img src="images/ain-food1.png"
+                         alt="My favourite food 1"
+                         class="interest-image">
+
+                    <img src="images/ain-food2.png"
+                         alt="My favourite food 2"
+                         class="interest-image">
+
+                    <img src="images/ain-food3.png"
+                         alt="My favourite food 3"
+                         class="interest-image">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MUSIC -->
+
+        <section class="interest-section interest-music">
+
+            <div class="interest-card">
+
+                <p class="interest-label">03 — MY PLAYLIST</p>
+
+                <h2>My Recent Favourite Music</h2>
+
+                <p>
+                    Music is an important part of my daily lifestyle. I enjoy
+                    listening to music during my free time because different
+                    songs can match different moods and emotions. Some songs
+                    make me feel relaxed, while others allow me to connect
+                    with their lyrics. Here are three songs that I have been
+                    listening to recently.
+                </p>
+
+
+                <div class="song-card">
+
+                    <h3>Cry For Me - The Weeknd</h3>
+
+                    <iframe
+                        src="https://embed.music.apple.com/us/song/1793654350"
+                        width="100%"
+                        height="175"
+                        frameborder="0"
+                        allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write">
+                    </iframe>
+
+                </div>
+
+
+                <div class="song-card">
+
+                    <h3>Cancer - My Chemical Romance</h3>
+
+                    <iframe
+                        src="https://embed.music.apple.com/us/song/209388856"
+                        width="100%"
+                        height="175"
+                        frameborder="0"
+                        allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write">
+                    </iframe>
+
+                </div>
+
+
+                <div class="song-card">
+
+                    <h3>Rayuan Perempuan Gila - Nadin Amizah</h3>
+
+                    <iframe
+                        src="https://embed.music.apple.com/us/song/1689165737"
+                        width="100%"
+                        height="175"
+                        frameborder="0"
+                        allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CLOSING -->
+
+        <section class="interest-closing">
+
+            <p class="interest-label">A LITTLE PART OF MY WORLD</p>
+
+            <h2>Enjoying the little things in life.</h2>
+
+            <p>
+                Finding happiness in the things I love, one moment at a time.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER - SAME AS HOME -->
+
+    <footer class="fashion-footer">
+
+        <p class="footer-brand">NURUL AIN · PORTFOLIO</p>
+
+        <p id="digital-clock"></p>
+
+        <p>
+            © 2026 Created by Nurul Ain Abdu Razal
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function updateClock() {
+            let now = new Date();
+
+            document.getElementById("digital-clock").innerHTML =
+                "✧ " + now.toLocaleString();
+        }
+
+        setInterval(updateClock, 1000);
+        updateClock();
+
+    </script>
+
+</body>
+</html>
