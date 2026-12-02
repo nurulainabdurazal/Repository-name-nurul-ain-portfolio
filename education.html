@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Education | Nurul Ain Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="education-page">
+
+<!-- HEADER -->
+<header class="fashion-header">
+    <div class="brand-name">
+        <a href="index.html">N.A.</a>
+    </div>
+
+    <nav class="fashion-navigation">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="interest.html">LIFESTYLE</a>
+        <a href="experience.html">EXPERIENCE</a>
+        <a href="education.html">EDUCATION</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <div class="header-year">EST. 2026</div>
+</header>
+
+<!-- MAIN CONTENT -->
+<main class="education-container">
+
+    <div class="education-heading">
+       <p class="education-label">04 — MY ACADEMIC JOURNEY</p>
+        <h1 class="education-title">My Education Journey</h1>
+
+        <p class="education-subtitle">
+            A journey through the places that shaped my learning and growth.
+        </p>
+    </div>
+
+    <!-- 1. KINDERGARTEN -->
+    <section class="education-row">
+
+        <div class="education-text">
+            <h2>1. Tabika Perpaduan Taman Batu Maung</h2>
+
+            <p class="education-address">
+                Tingkat Batu Maung 1,
+                11960 Batu Maung,
+                Bayan Lepas, Pulau Pinang.
+            </p>
+
+            <p>
+                My educational journey began at Tabika Perpaduan
+                Taman Batu Maung. During my time there, I actively
+                participated in dancing activities. These activities
+                allowed me to express myself, enjoy performing and
+                develop my confidence from a young age.
+            </p>
+        </div>
+
+        <div class="tadika-slideshow">
+            <img id="tadika-image"
+                 src="images/ain-tadika.png"
+                 alt="My Kindergarten Memories">
+
+            <div class="tadika-buttons">
+                <button onclick="previousTadika()">Previous</button>
+                <button onclick="nextTadika()">Next</button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- 2. PRIMARY SCHOOL -->
+    <section class="education-row">
+
+        <div class="education-images">
+            <img src="images/ain-sk.png"
+                 alt="My Primary School Memories">
+        </div>
+
+        <div class="education-text">
+            <h2>2. SK Masai</h2>
+
+            <p class="education-address">
+                10, Jalan Tengah, Kampung Sepakat,
+                81750 Masai, Johor.
+            </p>
+
+            <p>
+                During my primary school years at SK Masai,
+                I was actively involved in sports activities.
+                I participated in long jump, running and netball.
+                Through these activities, I learned the importance
+                of discipline, teamwork, sportsmanship and
+                determination.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- 3. SECONDARY SCHOOL -->
+    <section class="education-row">
+
+        <div class="education-text">
+            <h2>3. SMK Taman Rinting 2</h2>
+
+            <p class="education-address">
+                Jalan Rinting, Taman Rinting,
+                81750 Masai, Johor.
+            </p>
+
+            <p>
+                I continued my secondary education at SMK Taman
+                Rinting 2. During Form 2, I participated in the
+                school choir, where I gained experience in
+                performing and working together as a team.
+            </p>
+
+            <p>
+                In Form 4, I was promoted to Sergeant in the
+                Kadet Remaja Sekolah (KRS). This experience
+                helped me develop leadership, discipline
+                and responsibility.
+            </p>
+        </div>
+
+        <div class="education-images">
+            <img src="images/ain-smk1.png"
+                 alt="My Secondary School Memories">
+
+            <img src="images/ain-smk2.png"
+                 alt="Kadet Remaja Sekolah">
+        </div>
+
+    </section>
+
+    <!-- 4. UNIVERSITY -->
+    <section class="education-row">
+
+        <div class="education-text">
+            <h2>4. Universiti Teknologi MARA (UiTM)</h2>
+
+            <p class="education-address">
+                UiTM Segamat Campus, Johor.
+            </p>
+
+            <p>
+                I am currently pursuing a Diploma in Information
+                Management at Universiti Teknologi MARA (UiTM),
+                Segamat Campus.
+            </p>
+
+            <p>
+                Throughout my studies, I gained knowledge and
+                practical skills in managing information, records,
+                databases and information systems.
+            </p>
+
+            <p>
+                During my diploma studies, I was honoured to
+                receive the Dean's List Award in Semester 1,
+                Semester 3 and Semester 4. These achievements
+                motivated me to maintain my academic performance
+                and continue improving myself.
+            </p>
+
+            <h3>What I Have Learned Throughout the Semesters</h3>
+
+            <ul>
+                <li>Information and records management.</li>
+                <li>Database management and SQL.</li>
+                <li>Information systems.</li>
+                <li>Digital technology and communication.</li>
+                <li>Teamwork and problem-solving skills.</li>
+            </ul>
+        </div>
+
+        <div class="education-images">
+            <img src="images/dean1.png"
+                 alt="Dean's List Award">
+
+            <img src="images/dean2.png"
+                 alt="UiTM Campus Memories">
+        </div>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="fashion-footer">
+    <p class="footer-brand">NURUL AIN · PORTFOLIO</p>
+    <p id="digital-clock"></p>
+    <p>© 2026 Created by Nurul Ain Abdu Razal</p>
+</footer>
+
+<!-- DIGITAL CLOCK -->
+<script>
+function updateClock() {
+    let now = new Date();
+
+    document.getElementById("digital-clock").innerHTML =
+        "✧ " + now.toLocaleString();
+}
+
+setInterval(updateClock, 1000);
+updateClock();
+</script>
+
+<!-- TADIKA SLIDESHOW -->
+<script>
+let tadikaImages = [
+    "images/ain-tadika.png",
+    "images/ain-tadika1.png",
+    "images/ain-tadika2.png",
+    "images/ain-tadika3.png"
+];
+
+let tadikaIndex = 0;
+
+function showTadika() {
+    document.getElementById("tadika-image").src =
+        tadikaImages[tadikaIndex];
+}
+
+function nextTadika() {
+    tadikaIndex++;
+
+    if (tadikaIndex >= tadikaImages.length) {
+        tadikaIndex = 0;
+    }
+
+    showTadika();
+}
+
+function previousTadika() {
+    tadikaIndex--;
+
+    if (tadikaIndex < 0) {
+        tadikaIndex = tadikaImages.length - 1;
+    }
+
+    showTadika();
+}
+</script>
+
+</body>
+</html>

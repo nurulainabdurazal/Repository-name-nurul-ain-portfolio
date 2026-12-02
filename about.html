@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>About Me | Nurul Ain Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="about-page">
+
+<header class="fashion-header">
+    <div class="brand-name">
+        <a href="index.html">N.A.</a>
+    </div>
+
+    <nav class="fashion-navigation">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="interest.html">LIFESTYLE</a>
+        <a href="experience.html">EXPERIENCE</a>
+        <a href="education.html">EDUCATION</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <div class="header-year">EST. 2026</div>
+</header>
+
+<main>
+
+    <!-- SECTION 1: INTRODUCTION -->
+    <section class="about-opening">
+
+        <div class="about-heading">
+            <p class="about-label">01 — THE PERSON BEHIND THE PORTFOLIO</p>
+
+            <h1>Get to Know <span>Me.</span></h1>
+
+            <p class="about-subtitle">
+                A little introduction to who I am and my journey.
+            </p>
+        </div>
+
+        <div class="about-intro">
+
+            <div class="about-text">
+
+                <p class="about-label">A LITTLE ABOUT MYSELF</p>
+
+                <h2>Hello, I'm <span>Nurul Ain.</span></h2>
+
+                <p>
+                    Hello! My name is Nurul Ain Abdu Razal.
+                    Welcome to Princess Little website!
+                </p>
+
+                <p>
+                    I am a Diploma in Information Management
+                    student at Universiti Teknologi MARA (UiTM).
+                    This website is a place where I share
+                    information about myself, my interests,
+                    lifestyle, experiences and achievements.
+                </p>
+
+                <p>
+                    I enjoy discovering new things, exploring
+                    different experiences and learning new skills.
+                </p>
+
+                <p class="about-quote">
+                    "Enjoy every moment and keep growing."
+                </p>
+
+            </div>
+
+            <div class="profile-container">
+                <img
+                    src="images/ain-profile.png"
+                    alt="Nurul Ain profile photograph"
+                    class="complete-profile-frame">
+
+                <p class="profile-caption">
+                    A glimpse into my world
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SECTION 2: PERSONAL INFORMATION -->
+    <section class="personal-information-section">
+
+        <div class="personal-information-panel">
+
+            <p class="about-label">02 — PERSONAL DETAILS</p>
+
+            <h2>Getting to Know Me</h2>
+
+            <p class="information-subtitle">
+                A few details about myself.
+            </p>
+
+            <table>
+                <tr>
+                    <th>Personal Details</th>
+                    <th>Information</th>
+                </tr>
+
+                <tr>
+                    <td>Full Name</td>
+                    <td>Nurul Ain Abdu Razal</td>
+                </tr>
+
+                <tr>
+                    <td>Gender</td>
+                    <td>Female</td>
+                </tr>
+
+                <tr>
+                    <td>Religion</td>
+                    <td>Islam</td>
+                </tr>
+
+                <tr>
+                    <td>Born In</td>
+                    <td>Hospital Sultanah Aminah, Johor Bahru</td>
+                </tr>
+            </table>
+
+        </div>
+    </section>
+
+
+    <!-- SECTION 3: PERSONALITY -->
+    <section class="personality-section">
+
+        <p class="about-label">03 — MORE ABOUT ME</p>
+
+        <h2>My Personality</h2>
+
+        <p>
+            I consider myself a person who enjoys exploring
+            new experiences, learning different things and
+            appreciating the little moments in life.
+        </p>
+
+        <p class="personality-motto">
+            "Enjoy every moment and keep growing."
+        </p>
+
+    </section>
+
+</main>
+
+<footer class="fashion-footer">
+
+    <p class="footer-brand">NURUL AIN · PORTFOLIO</p>
+
+    <p id="digital-clock"></p>
+
+    <p>© 2026 Created by Nurul Ain Abdu Razal</p>
+
+</footer>
+
+<script>
+function updateClock() {
+    let now = new Date();
+
+    document.getElementById("digital-clock").innerHTML =
+        "✧ " + now.toLocaleString();
+}
+
+setInterval(updateClock, 1000);
+updateClock();
+</script>
+
+</body>
+</html>
